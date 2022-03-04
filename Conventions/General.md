@@ -1,5 +1,3 @@
-# General Conventions
-
 ## Pull requests
 
 ### Avoid unrelated refactors
