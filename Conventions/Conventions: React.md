@@ -1,5 +1,7 @@
 ## MobX
 
+[This this work][conventions]
+
 ### Avoid singleton stores
 
 Most of our stores should be bound to a component's lifecycle, rare are the cases where we really need a singleton store.
